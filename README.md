@@ -28,14 +28,14 @@ FacilityMaintainance | WiFi router repair | Functional
 
 ## Task 02
 ### Before Refactoring
-[Before Refactoring] (Task02_UML_Class_Diagram/Before Refactoring.png)
+![Before Refactoring] (Task02_UML_Class_Diagram/Before Refactoring.png)
 ### After Refactoring
-[After Refactoring] (Task02_UML_Class_Diagram/After Refactoring.png)
+![After Refactoring] (Task02_UML_Class_Diagram/After Refactoring.png)
 
 
 ## Task 03 : Sequential Cohesion
 ### Activity Diagram
-[Sequential Cohesion] (Task 03_Sequential_cohesion.draw.iio.png)
+![Sequential Cohesion] (Task 03_Sequential_cohesion.draw.iio.png)
 
 ## Reflection
 Through this lab, I have learned different types of cohesion. I learned how to identify coincidental cohesion in a God Class. I also Learned how refactoring divided a large class into smaller, more focused modules.
